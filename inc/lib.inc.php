@@ -6,10 +6,12 @@
         }
 
         foreach ($leftMenu as $item) { // перебирать все эл массива и создает ссылки
-        echo "<li><a href='" . $item['href'] . "'>" . $item['link'] . "</a></li>";
+            echo "<li><a href='" . $item['href'] . "'>" . $item['link'] . "</a></li>";
     }
-    }
+
         echo "</ul>";    //закрытие списка
+    }
+        
 ?>
 
     

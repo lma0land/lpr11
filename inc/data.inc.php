@@ -1,9 +1,9 @@
 <?php
-    $leftMenu= [
-        ['link' => 'Home','href' => 'index.php'],
-        ['link' => 'About us', 'href' => 'about.php'],
-        ['link' => 'Contacts', 'href' => 'contacts.php'],
-        ['link' => 'Table', 'href'=> 'table.php'],
-        ['link' => 'Calculator', 'href' => 'calc.php']
-
-    ];  ?>
+$leftMenu = [
+    ['link' => 'Главная', 'href' => 'index.php'],
+    ['link' => 'О нас', 'href' => 'index.php?id=about'],
+    ['link' => 'Контакты', 'href' => 'index.php?id=contact'],
+    ['link' => 'Таблица', 'href' => 'index.php?id=table'],
+    ['link' => 'Калькулятор', 'href' => 'index.php?id=calc']
+];
+ ?>
